@@ -25,7 +25,7 @@ Top Presentation Software include –
 
 6.	Visme – Visme is a free presentation platform that offers tools to create presentations, infographics, printables, documents, social graphics, website graphics, videos, flyers, animated GIF’s, charts, reports, graphs, timelines and flowcharts. It contains a huge directory of images and templates. It can be shared though multiple channels such as through download files, links, video etc.
 
-7.	Microsoft Sway – Microsoft Sway is an online presentation tool that allows users to create quick slides. It offers a number of templates and also a customization option. It is an easy to use interface with minimum formatting and design options. Users can create, edit and share presentations effortlessly with Microsoft Sway.
+7.	Microsoft Sway – Microsoft Sway is an online [presentation tool](https://www.360quadrants.com/software/presentation-software) that allows users to create quick slides. It offers a number of templates and also a customization option. It is an easy to use interface with minimum formatting and design options. Users can create, edit and share presentations effortlessly with Microsoft Sway.
 
 8.	Xtensio – Xtensio is a presentation platform that allows users to create a beautiful presentation easily. It has various options to add images, text, animation etc. to presentations. It is used in real time and changes are saved automatically. It allows consistent formatting across the presentation with their style guide tool. Data is also categorically organized for easy access.
 
